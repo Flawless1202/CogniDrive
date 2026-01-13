@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+jax
+jaxlib
+flax
+jaxtyping
+torch
+gym
+tqdm
+jupyter
